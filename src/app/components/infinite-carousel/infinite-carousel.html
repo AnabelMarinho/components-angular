@@ -1,0 +1,17 @@
+<div class="carousel-container">
+  <div class="carousel-track">
+
+    <ng-container *ngFor="let item of items.concat(items); let i = index">
+      
+      <div *ngIf="!isImage" class="card" [attr.aria-hidden]="i >= items.length">
+        {{ item }}
+      </div>
+
+      <div *ngIf="isImage" class="card-img" [attr.aria-hidden]="i >= items.length">
+        <img [src]="item" alt="" />
+      </div>
+
+    </ng-container>
+
+  </div>
+</div>
