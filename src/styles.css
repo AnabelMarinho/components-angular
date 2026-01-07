@@ -6,7 +6,33 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #3f3d3d;
-    padding: 2px;
+    background-color: var(--background);
+    padding: var(--page-padding);
 }
 
+:root {
+    --background: #3f3d3d;
+    --primary: #DE638A;;
+    --secondary: #4A3267;
+    --tertiary: #F7D9E5;
+    --quaternary: #C6BADE; 
+    --light: #F3D9E5;
+    --danger: #FF4C4C;
+
+    --radius: 8px;
+    --radius-full: 999px;
+
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-md: 1rem;
+    --text-lg: 1.125rem;
+
+    --title: clamp(1.8rem, calc(7vw + 1rem), 5rem);
+
+    --page-padding: min(5em, 8%);
+    
+    --space-xs: 0.25rem;
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lg: 2rem;
+}

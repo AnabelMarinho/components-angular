@@ -10,3 +10,4 @@ Cada componente foi criado com o objetivo de:
 Componentes feitos:
 
 - Carrossel infinito
+- Botão

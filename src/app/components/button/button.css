@@ -1,0 +1,84 @@
+.button {
+    display: inline-block;
+    color: var(--light);
+    cursor: pointer;
+    font-size: var(--text-md);
+    font-weight: bold;
+}
+
+/* Types */
+
+.button.default {
+  background-color: var(--primary);
+}
+
+.button.dark {
+    background-color: var(--secondary);
+}
+
+.button.danger {
+    background-color: var(--danger);
+}
+
+/* Border Radius */
+
+.button.sm-radius {
+    border-radius: var(--radius);
+}
+
+.button.full-radius {
+    border-radius: var(--radius-full);
+}
+
+/* Width size */
+
+.button.full-width {
+    width: 100%;
+}
+
+/* Height size */
+
+.button.md-height {
+    padding: var(--space-sm) var(--space-md);
+}
+
+.button.lg-height {
+    padding: var(--space-md) var(--space-lg);
+    font-size: var(--text-md);
+}
+
+.button.xs-height {
+    padding: var(--space-xs) var(--space-md);
+    font-size: var(--text-sm);
+}
+
+/* Border */
+
+.button.with-border {
+    border: 2px solid var(--light);
+}
+
+.button.border-none {
+    border: none;
+}
+
+/* Shadow */
+
+.button.default-shadow {
+   box-shadow: 2px 4px rgba(0, 0, 0);
+}
+
+.button.blur-shadow {
+   box-shadow:  2px 4px 8px 2px rgba(0, 0, 0, 1);
+}
+
+.button.blur-shadow {
+   box-shadow: 2px 4px 4px 2px rgba(0, 0, 0, 0.80);
+
+}
+
+/* Hover */
+
+.button:hover {
+  filter: brightness(1.1);
+}
