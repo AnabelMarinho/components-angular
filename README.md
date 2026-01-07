@@ -11,3 +11,4 @@ Componentes feitos:
 
 - Carrossel infinito
 - Botão
+- Card

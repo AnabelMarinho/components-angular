@@ -1,0 +1,20 @@
+<div class="card-container" [ngClass]="variant">
+    <div class="card-header">
+        <div class="header-title"><ng-content select="[card-header-title]"></ng-content></div>
+        <div class="header-icon"><ng-content select="[card-header-icon]"></ng-content></div>
+    </div>
+    <div class="card-content">
+        <div class="content-text">
+            <div class="content-subtitle"><ng-content select="[card-content-subtitle]"></ng-content></div>
+            <div class="content-description" 
+             [class.collapsed]="!isExpanded"
+             [class.expanded]="isExpanded"
+             (click)="toggleDescription()">
+            <ng-content select="[card-content-description]"></ng-content></div>
+            </div>
+        <div class="content-image"><ng-content select="[card-content-image]"></ng-content></div>
+    </div>
+    <div class="card-footer">
+       <div class="footer-icon"><ng-content select="[card-footer-icon]"></ng-content></div>
+    </div>
+</div>
